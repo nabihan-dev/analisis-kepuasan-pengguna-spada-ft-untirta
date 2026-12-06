@@ -4,11 +4,11 @@ Dosen Pengampu: Ferdian Bangkit Wijaya, S.Stat., M.Si.
 Universitas Sultan Ageng Tirtayasa
 
 ## Kelompok 3 (B26)
+- Nabihan Ahza (3337260143)
 - Fatur Rahman (3337260144)
 - Muhamad Noval (3337260154)
 - Muhamad Faisal (3337260093)
 - Achmad Abroar (3337260017)
-- Nabihan Ahza (3337260143)
 
 ## Tujuan
 Menguji pengaruh kemudahan penggunaan, kinerja sistem, dan fitur terhadap kepuasan mahasiswa Fakultas Teknik UNTIRTA pengguna SPADA.
