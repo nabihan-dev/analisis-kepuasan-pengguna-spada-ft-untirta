@@ -56,5 +56,9 @@ Seluruh pernyataan memakai skala Likert 1-5 (1 = Sangat tidak setuju, 5 = Sangat
 3. Buka `analisis_spada.R` di R atau RStudio, lalu jalankan seluruh skrip (Source).
 
 Hasil analisis akan tampil di Console.
+
+
+
+
 ## Cara Menjalankan
 
